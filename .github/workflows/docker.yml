@@ -29,7 +29,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 60
     permissions:
-      contents: read
+      # The SBOM step attaches the file to the release on tag builds
+      contents: write
       packages: write
       actions: read
 
