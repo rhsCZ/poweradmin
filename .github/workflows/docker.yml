@@ -30,7 +30,8 @@ jobs:
     timeout-minutes: 60
     if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     permissions:
-      contents: read
+      # The SBOM step attaches the file to the release on tag builds
+      contents: write
       packages: write
       actions: read
 
